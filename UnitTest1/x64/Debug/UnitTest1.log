@@ -1,0 +1,5 @@
+﻿  LongLong.cpp
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.3\ООП_РІ-13_Резниченко_ЛР-2.3\LongLong.cpp(141,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  ООП_РІ-13_Резниченко_ЛР-2.3.cpp
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.3\ООП_РІ-13_Резниченко_ЛР-2.3\ООП_РІ-13_Резниченко_ЛР-2.3.cpp(55,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  Generating Code...
